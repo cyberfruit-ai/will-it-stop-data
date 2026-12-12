@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Will It Stop? Ballistics Barrier & Velocity Simulation Dataset"
+message: "If you use this dataset, please cite it as below and keep the notice: Simulated by the Will It Stop? physics engine; no round was fired; not a test, a rating or advice."
+type: dataset
+authors:
+  - family-names: Serebryakov
+    given-names: Bogdan
+    affiliation: "CyberFruit Lab - FZCO (Cyberfruit)"
+  - name: "Will It Stop? crew"
+version: "b305df7+review2511+w26"
+date-released: "2026-11-25"
+url: "https://willitstop.com/data/"
+repository-code: "https://github.com/cyberfruit-ai/will-it-stop-data"
+license-url: "https://willitstop.com/terms/#data"
+keywords:
+  - ballistics
+  - terminal ballistics
+  - barrier penetration
+  - physics simulation
+  - Monte Carlo simulation
+  - muzzle velocity
+  - open data
+abstract: "Simulated terminal ballistics barrier penetration dataset from the Will It Stop? physics engine: 16 everyday objects tested against 10 rounds across 1,000 Monte Carlo takes per setup (160,000 simulated takes total) at 10 yards, square-on impact, alongside 30 sourced factory muzzle-velocity loads. Checked against 72 reference cases including US Army FM 3-06.11, NIJ 0101.06, and the FBI gel protocol. No round was fired."

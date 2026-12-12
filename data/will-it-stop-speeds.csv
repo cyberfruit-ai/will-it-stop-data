@@ -1,0 +1,31 @@
+group,cartridge,load,bullet_gr,muzzle_fps,muzzle_mph,muzzle_ms,muzzle_kmh,mach_59f,barrel_note,source_by,source_url
+common,.177 air pellet,"Umarex Ruger Blackhawk .177, lead pellet",7,900,614,274,988,0.81,"break barrel; 1,000 ft/s with an alloy pellet",Umarex USA,https://www.umarexusa.com/ruger-blackhawk-177-combo
+common,.22 LR,"CCI Standard Velocity, lead round nose",40,1070,730,326,1174,0.96,barrel not stated,CCI,https://www.cci-ammunition.com/rimfire/cci/standard-velocity/6-35.html
+common,.22 LR,CCI Mini-Mag,40,1235,842,376,1355,1.11,barrel not stated,CCI,https://www.cci-ammunition.com/rimfire/cci/target-mini-mag/6-30.html
+common,.380 Auto,Federal American Eagle FMJ,95,980,668,299,1075,0.88,3.75 in test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE380AP.html
+common,9mm Luger,Federal American Eagle FMJ,115,1180,805,360,1295,1.06,4 in test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE9DP.html
+common,9mm Luger,Federal American Eagle FMJ,124,1150,784,351,1262,1.03,4 in test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE9AP.html
+common,9mm Luger,Federal American Eagle FMJ flat point,147,1000,682,305,1097,0.90,4 in test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE9FP.html
+common,.40 S&W,Federal American Eagle FMJ,180,1000,682,305,1097,0.90,4 in test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE40R1.html
+common,.45 Auto,Federal American Eagle FMJ,230,890,607,271,977,0.80,5 in test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE45A.html
+common,.357 Magnum,Federal American Eagle JSP,158,1240,845,378,1361,1.11,4 in vented test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE357A.html
+common,.44 Rem Magnum,Federal American Eagle JHP,240,1230,839,375,1350,1.10,4 in vented test barrel,Federal,https://www.federalpremium.com/handgun/american-eagle/american-eagle-handgun/11-AE44A.html
+common,.223 Remington,Federal American Eagle FMJ boat-tail,55,3240,2209,988,3555,2.90,barrel not stated; industry standard 24 in,Federal,https://www.federalpremium.com/rifle/american-eagle/american-eagle-rifle/11-AE223.html
+common,5.56x45mm,Federal American Eagle XM193 FMJ boat-tail,55,3165,2158,965,3473,2.83,barrel not stated,Federal,https://www.federalpremium.com/rifle/american-eagle/american-eagle-rifle/11-AE193.html
+common,7.62x39mm,Federal Power-Shok soft point,123,2350,1602,716,2579,2.10,barrel not stated; industry standard 20 in,Federal,https://www.federalpremium.com/rifle/power-shok/11-76239B.html
+common,.308 Winchester,Federal American Eagle FMJ boat-tail,150,2820,1923,860,3094,2.53,barrel not stated; industry standard 24 in,Federal,https://www.federalpremium.com/rifle/american-eagle/american-eagle-rifle/11-AE308D.html
+common,.30-06 Springfield,Federal American Eagle FMJ boat-tail,150,2910,1984,887,3193,2.61,barrel not stated,Federal,https://www.federalpremium.com/rifle/american-eagle/american-eagle-rifle/11-AE3006N.html
+common,6.5 Creedmoor,Hornady Match ELD Match,140,2710,1848,826,2974,2.43,24 in test barrel,Hornady,https://www.hornady.com/ammunition/rifle/6-5-creedmoor-140-gr-eld-match
+common,.300 Win Mag,Federal Power-Shok soft point,180,2960,2018,902,3248,2.65,barrel not stated,Federal,https://www.federalpremium.com/rifle/power-shok/11-300WBS.html
+common,"12 gauge, 2¾ in",Federal Power-Shok Rifled Slug,438,1610,1098,491,1767,1.44,barrel not stated; 438 gr = 1 oz,Federal,https://www.federalpremium.com/shotshell/power-shok-rifled-slug/11-F127+RS.html
+common,.50 BMG,Hornady A-TIP Match,750,2815,1919,858,3089,2.52,36 in test barrel,Hornady,https://www.hornady.com/ammunition/rifle/50-bmg-750-gr-a-tip-match
+fastest,.22-250 Remington,Hornady Superformance Varmint NTX,35,4450,3034,1356,4883,3.99,2022 chart; not found on a current product page,Hornady,https://static.hornady.media/presscenter/docs/1410998060-2022-Standard-Ballistics-Chart.pdf
+fastest,.204 Ruger,Hornady Superformance Varmint NTX,24,4400,3000,1341,4828,3.94,26 in test barrel; current product page,Hornady,https://www.hornady.com/ammunition/rifle/204-ruger-24-gr-ntx-superformance-varmint
+fastest,.17 Remington,Remington Premier AccuTip-V,20,4250,2898,1295,4663,3.81,listed Available,Remington,https://www.remington.com/rifle/premier-accutip-v/29-29162.html
+fastest,.204 Ruger,Remington Premier AccuTip-V,32,4225,2881,1288,4636,3.78,,Remington,https://www.remington.com/rifle/premier-accutip-v/
+fastest,.204 Ruger,Hornady Superformance Varmint V-MAX,32,4225,2881,1288,4636,3.78,26 in barrel; 2022 chart,Hornady,https://static.hornady.media/presscenter/docs/1410998060-2022-Standard-Ballistics-Chart.pdf
+fastest,.17 Rem Fireball,Remington Premier AccuTip-V,20,4000,2727,1219,4389,3.58,,Remington,https://www.remington.com/rifle/premier-accutip-v/
+fastest,.22-250 Remington,Hornady Superformance Varmint V-MAX,50,4000,2727,1219,4389,3.58,2022 chart,Hornady,https://static.hornady.media/presscenter/docs/1410998060-2022-Standard-Ballistics-Chart.pdf
+fastest,.204 Ruger,Winchester Varmint X,32,4000,2727,1219,4389,3.58,,Winchester,https://winchester.com/Products/Ammunition/Rifle/Varmint-X/X204P
+fastest,.220 Swift,Winchester Super-X,50,3870,2639,1180,4246,3.47,,Winchester,https://winchester.com/Products/Ammunition/Rifle/Super-X/X220S
+fastest,.220 Swift,Hornady Varmint Express V-MAX,55,3680,2509,1122,4038,3.30,2022 chart,Hornady,https://static.hornady.media/presscenter/docs/1410998060-2022-Standard-Ballistics-Chart.pdf

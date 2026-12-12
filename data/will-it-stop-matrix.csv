@@ -1,0 +1,161 @@
+round,round_name,bullet_weight_gr,muzzle_velocity_fps,object,object_name,object_thickness_in,model,one_object_stops_share,objects_to_stop_9_in_10,count_note,most_often_stops_in_object,speed_after_one_fps,takes,distance_yd,engine_commit
+air_177,.177 air rifle,8,551,drywall_12,Drywall sheet,0.492,checked,0,3,ok,3,366,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,glass_4,Window glass,0.157,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,plywood_18,Plywood sheet,0.709,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,pine_50,Pine board,1.969,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,book_dict,Thick dictionary,2.756,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,bottle_15,Water bottle,3.543,estimated,0,2,ok,2,212,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,watermelon,Watermelon,9.843,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,phone,Smartphone,0.307,rough,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,pan_cast,Cast-iron pan,0.197,rough,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,car_door,Car door,4.394,rough,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,steel_3,Mild steel sheet,0.118,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,ar500_6,Hardened steel plate,0.25,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,brick_red,Red brick,4.724,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+air_177,.177 air rifle,8,551,kevlar_3a,Soft aramid panel,0.315,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,1136,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,glass_4,Window glass,0.157,estimated,0,7,ok,6,1043,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,plywood_18,Plywood sheet,0.709,estimated,0,7,ok,7,1091,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,pine_50,Pine board,1.969,estimated,0,3,ok,3,850,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,book_dict,Thick dictionary,2.756,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,bottle_15,Water bottle,3.543,estimated,0,4,ok,4,969,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,watermelon,Watermelon,9.843,estimated,0,2,ok,2,254,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,phone,Smartphone,0.307,rough,0,,withdrawn,,967,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,pan_cast,Cast-iron pan,0.197,rough,0.886,2,ok,1,244,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,car_door,Car door,4.394,rough,0.001,,withdrawn,,620,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,steel_3,Mild steel sheet,0.118,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,ar500_6,Hardened steel plate,0.25,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,brick_red,Red brick,4.724,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+22lr,.22 rimfire rifle,40,1247,kevlar_3a,Soft aramid panel,0.315,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,1107,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,glass_4,Window glass,0.157,estimated,0,,more_than_9,,1055,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,plywood_18,Plywood sheet,0.709,estimated,0,,more_than_9,9,1078,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,pine_50,Pine board,1.969,estimated,0,6,ok,5,1024,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,book_dict,Thick dictionary,2.756,estimated,0,3,ok,3,783,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,bottle_15,Water bottle,3.543,estimated,0,8,ok,7,1026,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,watermelon,Watermelon,9.843,estimated,0,4,ok,3,768,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,phone,Smartphone,0.307,rough,0,,withdrawn,,1031,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,pan_cast,Cast-iron pan,0.197,rough,0.003,2,ok,2,550,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,car_door,Car door,4.394,rough,0,,withdrawn,,1019,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,steel_3,Mild steel sheet,0.118,checked,0,2,ok,2,571,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,ar500_6,Hardened steel plate,0.25,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,brick_red,Red brick,4.724,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+9x19_fmj,9mm pistol,124,1181,kevlar_3a,Soft aramid panel,0.315,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,843,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,glass_4,Window glass,0.157,estimated,0,,more_than_9,,810,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,plywood_18,Plywood sheet,0.709,estimated,0,7,ok,7,800,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,pine_50,Pine board,1.969,estimated,0,4,ok,4,736,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,book_dict,Thick dictionary,2.756,estimated,0,2,ok,2,516,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,bottle_15,Water bottle,3.543,estimated,0,8,ok,7,789,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,watermelon,Watermelon,9.843,estimated,0,4,ok,4,623,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,phone,Smartphone,0.307,rough,0,,withdrawn,,736,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,pan_cast,Cast-iron pan,0.197,rough,0.381,2,ok,2,284,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,car_door,Car door,4.394,rough,0,,withdrawn,,710,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,steel_3,Mild steel sheet,0.118,checked,0.457,2,ok,2,216,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,ar500_6,Hardened steel plate,0.25,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,brick_red,Red brick,4.724,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+45acp_fmj,.45 pistol,230,886,kevlar_3a,Soft aramid panel,0.315,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,1180,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,glass_4,Window glass,0.157,estimated,0,,more_than_9,,1137,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,plywood_18,Plywood sheet,0.709,estimated,0,,more_than_9,7,1151,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,pine_50,Pine board,1.969,estimated,0,7,ok,6,1110,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,book_dict,Thick dictionary,2.756,estimated,0,3,ok,2,607,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,bottle_15,Water bottle,3.543,estimated,0,8,ok,7,1041,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,watermelon,Watermelon,9.843,estimated,0,4,ok,3,739,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,phone,Smartphone,0.307,rough,0,,withdrawn,,1104,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,pan_cast,Cast-iron pan,0.197,rough,0,2,ok,2,711,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,car_door,Car door,4.394,rough,0,,withdrawn,,1105,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,steel_3,Mild steel sheet,0.118,checked,0,2,ok,2,738,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,ar500_6,Hardened steel plate,0.25,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,brick_red,Red brick,4.724,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+357mag_jsp,.357 revolver,158,1247,kevlar_3a,Soft aramid panel,0.315,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,3105,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,glass_4,Window glass,0.157,estimated,0,,more_than_9,,2934,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,plywood_18,Plywood sheet,0.709,estimated,0,,more_than_9,,3137,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,pine_50,Pine board,1.969,estimated,0,8,ok,7,3102,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,book_dict,Thick dictionary,2.756,estimated,0,4,ok,3,2715,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,bottle_15,Water bottle,3.543,estimated,0,5,ok,4,2803,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,watermelon,Watermelon,9.843,estimated,0,2,ok,2,624,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,phone,Smartphone,0.307,rough,0,,withdrawn,,3127,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,pan_cast,Cast-iron pan,0.197,rough,0,3,ok,3,2348,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,car_door,Car door,4.394,rough,0,,withdrawn,,3108,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,steel_3,Mild steel sheet,0.118,checked,0,3,ok,3,2525,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,ar500_6,Hardened steel plate,0.25,checked,0.03,2,ok,2,855,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,brick_red,Red brick,4.724,estimated,0.99,1,ok,1,,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+556_m193,5.56 rifle,55,3248,kevlar_3a,Soft aramid panel,0.315,checked,0,,withdrawn,,2719,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,2258,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,glass_4,Window glass,0.157,estimated,0,,more_than_9,,2179,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,plywood_18,Plywood sheet,0.709,estimated,0,,more_than_9,,2269,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,pine_50,Pine board,1.969,estimated,0,8,ok,7,2234,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,book_dict,Thick dictionary,2.756,estimated,0,6,ok,5,1986,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,bottle_15,Water bottle,3.543,estimated,0,6,ok,6,2120,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,watermelon,Watermelon,9.843,estimated,0,3,ok,2,1295,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,phone,Smartphone,0.307,rough,0,,withdrawn,,2255,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,pan_cast,Cast-iron pan,0.197,rough,0,3,ok,3,1715,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,car_door,Car door,4.394,rough,0,,withdrawn,,2256,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,steel_3,Mild steel sheet,0.118,checked,0,4,ok,4,1830,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,ar500_6,Hardened steel plate,0.25,checked,0.999,1,ok,1,,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,brick_red,Red brick,4.724,estimated,0.078,2,ok,2,1549,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,concrete_100,Concrete block,3.937,estimated,0.962,1,ok,1,577,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+762x39_ps,7.62×39 rifle,122,2356,kevlar_3a,Soft aramid panel,0.315,checked,0,,withdrawn,,2005,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,1306,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,glass_4,Window glass,0.157,estimated,0,,more_than_9,,1404,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,plywood_18,Plywood sheet,0.709,estimated,0,7,ok,7,1315,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,pine_50,Pine board,1.969,estimated,0,4,ok,4,1213,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,book_dict,Thick dictionary,2.756,estimated,0.107,2,ok,2,371,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,bottle_15,Water bottle,3.543,estimated,0,6,ok,5,974,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,watermelon,Watermelon,9.843,estimated,0,3,ok,3,467,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,phone,Smartphone,0.307,rough,0,,withdrawn,,1335,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,pan_cast,Cast-iron pan,0.197,rough,0.052,2,ok,2,557,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,car_door,Car door,4.394,rough,0,,withdrawn,,1271,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,steel_3,Mild steel sheet,0.118,checked,0.007,2,ok,2,638,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,ar500_6,Hardened steel plate,0.25,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,brick_red,Red brick,4.724,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+12ga_slug,12 gauge slug,438,1558,kevlar_3a,Soft aramid panel,0.315,checked,1,1,ok,1,,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,2701,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,glass_4,Window glass,0.157,estimated,0,,more_than_9,,2620,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,plywood_18,Plywood sheet,0.709,estimated,0,,more_than_9,,2717,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,pine_50,Pine board,1.969,estimated,0,9,ok,8,2691,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,book_dict,Thick dictionary,2.756,estimated,0,5,ok,4,2455,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,bottle_15,Water bottle,3.543,estimated,0,6,ok,6,2549,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,watermelon,Watermelon,9.843,estimated,0,3,ok,3,927,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,phone,Smartphone,0.307,rough,0,,withdrawn,,2708,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,pan_cast,Cast-iron pan,0.197,rough,0,4,ok,3,2177,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,car_door,Car door,4.394,rough,0,,withdrawn,,2709,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,steel_3,Mild steel sheet,0.118,checked,0,5,ok,4,2305,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,ar500_6,Hardened steel plate,0.25,checked,0.986,1,ok,1,194,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,brick_red,Red brick,4.724,estimated,0.959,1,ok,1,559,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,concrete_100,Concrete block,3.937,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,sandbag,Sandbag,11.811,estimated,1,1,ok,1,,1000,10,b305df7+review2511+w26
+308_m80,.308 rifle,147,2789,kevlar_3a,Soft aramid panel,0.315,checked,0,,withdrawn,,2408,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,drywall_12,Drywall sheet,0.492,checked,0,,more_than_9,,2851,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,glass_4,Window glass,0.157,estimated,0,,more_than_9,,2827,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,plywood_18,Plywood sheet,0.709,estimated,0,,more_than_9,,2862,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,pine_50,Pine board,1.969,estimated,0,,more_than_9,,2847,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,book_dict,Thick dictionary,2.756,estimated,0,8,ok,7,2694,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,bottle_15,Water bottle,3.543,estimated,0,9,ok,8,2761,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,watermelon,Watermelon,9.843,estimated,0,4,ok,4,2329,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,phone,Smartphone,0.307,rough,0,,withdrawn,,2863,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,pan_cast,Cast-iron pan,0.197,rough,0,6,ok,5,2506,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,car_door,Car door,4.394,rough,0,,withdrawn,,2865,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,steel_3,Mild steel sheet,0.118,checked,0,,more_than_9,,2608,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,ar500_6,Hardened steel plate,0.25,checked,0,3,ok,3,2179,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,brick_red,Red brick,4.724,estimated,0.003,3,ok,2,2302,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,concrete_100,Concrete block,3.937,estimated,0.416,2,ok,2,1179,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,sandbag,Sandbag,11.811,estimated,0.019,2,ok,2,600,1000,10,b305df7+review2511+w26
+50bmg_m33,.50 rifle,661,2910,kevlar_3a,Soft aramid panel,0.315,checked,0,,withdrawn,,2737,1000,10,b305df7+review2511+w26
