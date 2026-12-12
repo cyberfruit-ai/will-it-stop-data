@@ -33,13 +33,13 @@ All barrier rows simulate a 10-yard, square-on shot across 1,000 Monte Carlo tak
 |---|---|---:|---:|---:|---:|---|
 | 9mm pistol (124 gr FMJ) | 1.5 L water bottle | 0% | 8 | 7th | 1,026 ft/s | [Can water stop a bullet?](https://willitstop.com/can-water-stop-a-bullet/) |
 | 5.56 rifle (55 gr FMJ) | 1.5 L water bottle | 0% | 5 | 4th | 2,803 ft/s | Breaks up sooner than slower 9mm |
-| .308 rifle (150 gr FMJ) | 1.5 L water bottle | 0% | 6 | 6th | 2,549 ft/s | [Can water stop a bullet?](https://willitstop.com/can-water-stop-a-bullet/) |
-| .50 rifle (660 gr FMJ) | 1.5 L water bottle | 0% | 9 | 8th | 2,761 ft/s | Heavier bullet carries momentum further |
+| .308 rifle (147 gr FMJ) | 1.5 L water bottle | 0% | 6 | 6th | 2,549 ft/s | [Can water stop a bullet?](https://willitstop.com/can-water-stop-a-bullet/) |
+| .50 rifle (661 gr FMJ) | 1.5 L water bottle | 0% | 9 | 8th | 2,761 ft/s | Heavier bullet carries momentum further |
 | 9mm pistol (124 gr FMJ) | Thick dictionary (2¾ in) | 0% | 3 | 3rd | 783 ft/s | [Can a book stop a bullet?](https://willitstop.com/can-a-book-stop-a-bullet/) |
-| .308 rifle (150 gr FMJ) | 12 in sandbag | 100% | 1 | 1st | — | [Do sandbags stop bullets?](https://willitstop.com/do-sandbags-stop-bullets/) |
+| .308 rifle (147 gr FMJ) | 12 in sandbag | 100% | 1 | 1st | — | [Do sandbags stop bullets?](https://willitstop.com/do-sandbags-stop-bullets/) |
 | 9mm pistol (124 gr FMJ) | ⅛ in mild steel | 0% | 2 | 2nd | 571 ft/s | [Can steel stop a bullet?](https://willitstop.com/can-steel-stop-a-bullet/) |
-| .308 rifle (150 gr FMJ) | ¼ in AR500 hardened plate | 98.6% | 1 | 1st | 194 ft/s | [Can steel stop a bullet?](https://willitstop.com/can-steel-stop-a-bullet/) |
-| 5.56 rifle (55 gr FMJ) | ¼ in AR500 hardened plate | 3.0% | 2 | 2nd | 855 ft/s | Higher velocity defeats ¼ in AR500 in 97% of takes |
+| .308 rifle (147 gr FMJ) | ¼ in hardened steel plate (500 Brinell) | 98.6% | 1 | 1st | 194 ft/s | [Can steel stop a bullet?](https://willitstop.com/can-steel-stop-a-bullet/) |
+| 5.56 rifle (55 gr FMJ) | ¼ in hardened steel plate (500 Brinell) | 3.0% | 2 | 2nd | 855 ft/s | Higher velocity defeats ¼ in hardened plate in 97% of takes |
 | 9mm pistol (124 gr FMJ) | Bare car door | 0% | *withdrawn* | — | 1,019 ft/s | Multi-door count withdrawn ([Corrections](https://willitstop.com/corrections/)) |
 | 9mm pistol (124 gr FMJ) | Smartphone | 0% | *withdrawn* | — | 1,031 ft/s | Multi-phone count withdrawn ([Corrections](https://willitstop.com/corrections/)) |
 
