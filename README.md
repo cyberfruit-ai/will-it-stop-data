@@ -6,6 +6,7 @@ Open dataset from the physics engine behind **[Will It Stop?](https://willitstop
 
 - **Live dataset documentation:** https://willitstop.com/data/
 - **Zenodo archive (DOI):** https://doi.org/10.5281/zenodo.25147034 (all versions: https://doi.org/10.5281/zenodo.25147033)
+- **Kaggle dataset:** https://www.kaggle.com/datasets/cyberfruitteam/what-stops-a-bullet-160000-simulated-takes
 - **Full barrier matrix & comparisons:** https://willitstop.com/what-can-stop-a-bullet/
 - **Speed tables & 100-yard race:** https://willitstop.com/how-fast-does-a-bullet-travel/
 - **Physics methodology & 72 reference cases:** https://willitstop.com/methodology/
