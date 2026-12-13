@@ -5,6 +5,7 @@ Open dataset from the physics engine behind **[Will It Stop?](https://willitstop
 > **Important notice:** *Simulated by the Will It Stop? physics engine; no round was fired; not a test, a rating or advice.*
 
 - **Live dataset documentation:** https://willitstop.com/data/
+- **Zenodo archive (DOI):** https://doi.org/10.5281/zenodo.25147034 (all versions: https://doi.org/10.5281/zenodo.25147033)
 - **Full barrier matrix & comparisons:** https://willitstop.com/what-can-stop-a-bullet/
 - **Speed tables & 100-yard race:** https://willitstop.com/how-fast-does-a-bullet-travel/
 - **Physics methodology & 72 reference cases:** https://willitstop.com/methodology/
@@ -72,7 +73,7 @@ python3 examples/analyze.py
 
 If you use these numbers in an article, paper, video, lesson, or chart, please cite:
 
-> Will It Stop? (2026). *Barrier results: 16 objects against 10 rounds, simulated.* Engine `b305df7+review2511+w26`. https://willitstop.com/data/
+> Serebryakov, B. (2026). *Will It Stop? Barrier penetration simulation: 16 objects × 10 rounds, 160,000 Monte Carlo takes* (Version `b305df7+review2511+w26`) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25147034 · https://willitstop.com/data/
 
 See [`CITATION.cff`](CITATION.cff) for structured citation metadata.
 

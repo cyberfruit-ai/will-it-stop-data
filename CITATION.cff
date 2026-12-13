@@ -8,6 +8,7 @@ authors:
     affiliation: "CyberFruit Lab - FZCO (Cyberfruit)"
   - name: "Will It Stop? crew"
 version: "b305df7+review2511+w26"
+doi: "10.5281/zenodo.25147034"
 date-released: "2026-11-25"
 url: "https://willitstop.com/data/"
 repository-code: "https://github.com/cyberfruit-ai/will-it-stop-data"
